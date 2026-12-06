@@ -1,0 +1,14 @@
+#include <stdio.h>
+int DollarToINR(int iNo)
+{
+    return iNo * 70;
+}
+int main()
+{
+    int iValue, iRet;
+    printf("Enter amount in USD: ");
+    scanf("%d", &iValue);
+    iRet = DollarToINR(iValue);
+    printf("Value in INR is %d", iRet);
+    return 0;
+}
